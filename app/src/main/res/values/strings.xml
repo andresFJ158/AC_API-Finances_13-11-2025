@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Finances</string>
+    <string name="main_title">Selecciona una opción para continuar</string>
+    <string name="main_open_api">Ver resultados de la API</string>
+    <string name="main_open_database">Ver registros locales</string>
+    <string name="api_title">Resultados de la API</string>
+    <string name="api_empty">No se encontraron datos en la API.</string>
+    <string name="api_refresh">Actualizar</string>
+    <string name="api_save">Guardar en la base de datos</string>
+    <string name="database_title">Registros Guardados</string>
+    <string name="database_empty">Aún no hay registros en la base de datos local.</string>
+    <string name="database_add">Agregar registro</string>
+    <string name="database_refresh">Actualizar lista</string>
+    <string name="database_item_details">ID: %1$d · Tipo: %2$s · Región: %3$s</string>
+    <string name="database_saved">Registro guardado correctamente</string>
+    <string name="database_updated">Registro actualizado</string>
+    <string name="database_deleted">Registro eliminado</string>
+    <string name="database_delete_confirm">¿Seguro que deseas eliminar este registro?</string>
+    <string name="database_delete_title">Eliminar registro</string>
+    <string name="database_delete_accept">Eliminar</string>
+    <string name="dialog_id">ID</string>
+    <string name="dialog_type">Tipo</string>
+    <string name="dialog_asset_class">Clase de activo</string>
+    <string name="dialog_locale">Localización</string>
+    <string name="dialog_name">Nombre</string>
+    <string name="dialog_url">URL</string>
+    <string name="dialog_save">Guardar</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="dialog_title_new">Nuevo registro</string>
+    <string name="dialog_title_edit">Editar registro</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="api_loaded">Datos de la API cargados</string>
+    <string name="api_saved">Datos guardados correctamente</string>
+    <string name="api_error_empty">No hay datos para guardar</string>
+</resources>
